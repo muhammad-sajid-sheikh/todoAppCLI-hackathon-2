@@ -1,55 +1,91 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!-- SYNC IMPACT REPORT
+Version change: N/A → 1.0.0 (Initial version)
+Modified principles: N/A
+Added sections: Core Principles (Spec-Driven Development, No Manual Coding, Claude Code as Agent, Spec-Kit Plus Authority, Sequential Phase Completion)
+Removed sections: N/A
+Templates requiring updates:
+- .specify/templates/plan-template.md ✅ updated
+- .specify/templates/spec-template.md ✅ updated
+- .specify/templates/tasks-template.md ✅ updated
+- .specify/templates/commands/*.md ⚠ pending
+Follow-up TODOs: None
+-->
+
+# Hackathon Todo System Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Spec-Driven Development (NON-NEGOTIABLE)
+All development must follow spec-driven methodology. No code implementation is allowed without first creating proper specifications. Every feature starts with a clear, testable specification before any implementation work begins.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. No Manual Coding (NON-NEGOTIABLE)
+Manual coding by humans is strictly prohibited. Claude Code is the sole implementation agent for all development work. All code must be generated through the Spec-Kit Plus system and Claude Code agent.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Claude Code as Sole Implementation Agent
+Claude Code is the only authorized implementation tool. All code generation, refactoring, and maintenance must be performed by Claude Code following the agentic development workflow.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Spec-Kit Plus Authority
+Spec-Kit Plus is the authoritative specification system. All specifications, plans, and tasks must be created and maintained using Spec-Kit Plus templates and workflows.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Sequential Phase Completion
+All phases must be completed in strict sequential order. No phase can be skipped or worked on simultaneously. Each phase must be completed and reviewed before moving to the next phase.
 
-### [PRINCIPLE_6_NAME]
+### VI. Agentic Development Workflow
+The development workflow must follow the 5-step process: (1) Write Specification, (2) Generate Implementation Plan, (3) Break Plan into Tasks, (4) Implement using Claude Code, (5) Review & iterate via specs.
 
+## Phase Progression
 
-[PRINCIPLE__DESCRIPTION]
+### Phase I — In-Memory Console App
+- Python CLI application
+- In-memory task storage
+- Single user
+- Basic CRUD functionality
+- No persistence
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+### Phase II — Full-Stack Web Application
+- Multi-user system
+- FastAPI backend
+- Next.js frontend
+- Neon PostgreSQL
+- JWT-based authentication (Better Auth)
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+### Phase III — AI Chatbot with MCP
+- Natural language task management
+- OpenAI Agents SDK
+- MCP server exposing task tools
+- Stateless backend with DB-backed conversations
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+### Phase IV — Local Kubernetes Deployment
+- Dockerized services
+- Helm charts
+- Minikube deployment
+- AI-assisted DevOps (kubectl-ai, kagent, Gordon)
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+### Phase V — Advanced Cloud & Event-Driven System
+- Kafka-based architecture
+- Dapr integration
+- Recurring tasks, reminders
+- Cloud deployment (AKS / GKE / OKE)
+- CI/CD, monitoring, audit logs
+
+## Quality Standards and Evaluation Focus
+
+### Quality Standards
+- Clean, readable, modular code
+- Proper folder structure
+- Meaningful specs history
+- Clear documentation
+- Reproducible setup
+
+### Evaluation Focus
+- Correct use of spec-driven development
+- Quality of agent prompts
+- Phase-by-phase discipline
+- Architectural clarity
+- Evolution across phases
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+The constitution represents the highest authority for development practices. All development work must comply with these principles. Amendments require explicit documentation and approval process. All implementation must follow the defined agentic development workflow. This project demonstrates modern AI-native software engineering, not just a Todo application.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2025-01-01 | **Last Amended**: 2025-12-27

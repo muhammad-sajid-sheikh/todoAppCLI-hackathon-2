@@ -1,0 +1,28 @@
+[project]
+name = "todo-console-app"
+version = "0.1.0"
+description = "A command-line Todo application using Python that stores all tasks in memory and demonstrates basic CRUD functionality"
+authors = [
+    {name = "Claude Code", email = "claude@example.com"}
+]
+readme = "README.md"
+requires-python = ">=3.13"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+dependencies = []
+
+[project.scripts]
+todo = "src.cli.main:main"
+
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_classes = ["Test*"]
+python_functions = ["test_*"]
